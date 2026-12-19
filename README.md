@@ -1,2 +1,3 @@
 # apna-college-demo
-this is my first repos
+This is my first git repos
+Author- Sheeharsh Sharma
